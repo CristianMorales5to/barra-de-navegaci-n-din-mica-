@@ -1,0 +1,42 @@
+.cabecera-sitio {
+    background-color: #2c3e50;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.menu-principal ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.menu-principal li {
+    margin-left: 10px;
+}
+
+.menu-principal a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.menu-principal a:hover {
+    background-color: orange;
+    color: #222;
+}
+.menu-principal a:focus {
+    outline: 3px solid yellow;
+    outline-offset: 2px;
+}
